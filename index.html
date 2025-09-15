@@ -6,6 +6,92 @@
   <title>송주령의 바보페이지</title>
 </head>
 <body>
-  <div style="color: blue; font-size:1500%; font-weight: bold;">송주령 바보</style>
+  Hello world
+
+  <p>
+    p태그입니다
+  </p>
+  <strong>strong태그입니다</strong>
+  <br>
+  <strong>strong태그입니다</strong>
+  
+  <div style="border: 1px solid red;">
+    <p>img 태그 영역<br>
+      <img src="https://www.bizhankook.com/upload/bk/article/202507/thumb/29894-72996-sample.jpg" alt="케데헌 이미지" width="200">
+    </p>
+    <a href="https://www.naver.com"  target="_blank">네이버로 이동</a>
+  </div>
+  <!-- 제목 태그 -->
+  <h1 style="display: inline-block;"><span style="color: red; font-size: 400%;">송</span><span style="color: orange; font-size: 500%;">주</span><span style="color: yellow; font-size: 600%;">령</span> <span style="color: green ; font-size: 700%;">바</span><span style="color: blue; font-size: 800%;">보</span></h1>
+  <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhgLbMsmN8e5xdiuUkPylNLeMPrRy2UeVJo10RZ8PQLrggEpHUOih6ZMXPBFtUFPaUTum8jovHHd_GSqeGtZJWtxCqjTehPw-kgfgri_I" alt="" width="300">
+  <p style="font-size: 400%; font-style: italic; margin: 0;" ><strong>※증명사진입니다.※</strong></p>
+
+  <form action="">
+    <label for="user-id">ID</label>
+    <input type="text" name="user-id" placeholder="ID를 입력해주세요" required id="user-id">
+
+    <label for="user-password">Password</label>
+    <input type="password" name="user-password" placeholder="Password를 입력해주세요" required id="user-password">
+    
+    <!-- 제출버튼을 만드는 두가지 방법 -->
+    <input type="submit" value="로그인">
+  </form>
+
+
+  <hr>
+  <h2>제목입니다</h2>
+  <h3>제목입니다</h3>
+  <h4>제목입니다</h4>
+  <h5>제목입니다</h5>
+  <h6>제목입니다</h6>
+
+  <!-- 리스트 태그 -->
+  <h3>우리 강의에서 다루는 언어</h3>
+
+  <!-- 순서가 없는 리스트: ul-->
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ul>
+  <!-- 순서가 있는 리스트: ol-->
+  <ol>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ol>
+  <!-- Form 요소 -->
+  <form action="">
+    <label for="user-id">ID</label>
+    <input type="text" name="user-id" placeholder="ID를 입력해주세요" required id="user-id">
+
+    <label for="user-password">Password</label>
+    <input type="password" name="user-password" placeholder="Password를 입력해주세요" required id="user-password">
+
+      <!-- 제출버튼을 만드는 두가지 방법 -->
+    <input type="submit">
+  </form>
+
+  <button>로그인</button>
+
+  <!--체크 버튼-->
+  <form action="">
+    <p>음식 선택</p>
+    <input type="checkbox" name="food" value="chicken"/> 치킨
+    <input type="checkbox" name="food" value="pizza"/> 피자
+    <input type="checkbox" name="food" value="gimbab"/> 김밥
+    <input type="checkbox" name="food" value="hambeger"/> 햄버거
+    <input type="submit" value="제출하기">
+  </form>
+
+  <!--한개만 선택 가능-->
+  <form action="">
+    <p>성별 선택</p>
+    <input type="radio" name="gender" value="male" id="male"/> <label for="male">남자</label>
+    <input type="radio" name="gender" value="female" id="female"/><label for="female">여자</label> 
+
+    <br>
+    <input type="submit" value="제출하기">
+  </form>
 </body> 
 </html>
